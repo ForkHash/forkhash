@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ForkHash Technologies</title>
+<meta name="theme-color" content="#101317">
+<link rel="icon" href="images/Logo/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="images/Logo/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/Logo/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/Logo/apple-touch-icon.png">
+<link rel="manifest" href="images/Logo/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<svg class="grain" width="100%" height="100%">
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="100%" height="100%" filter="url(#n)"/>
+</svg>
+<div class="atmosphere"></div>
+
+<!-- Nav -->
+<nav class="top-nav" id="topNav">
+  <a href="#" class="nav-brand">ForkHash<span>Technologies</span></a>
+  <ul class="nav-links">
+    <li><a href="#features">Services</a></li>
+    <li><a href="#products">Products</a></li>
+    <!--<li><a href="#pricing">Pricing</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#integrations">Integrations</a></li>
+    <li><a href="#faq">FAQ</a></li>-->
+  </ul>
+  <a href="#cta" class="nav-cta">Contact Us</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span class="toggle-bar"></span><span class="toggle-bar"></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <div class="mobile-menu-links">
+      <a href="#" class="mobile-menu-link" data-index="01">Home</a>
+      <a href="#features" class="mobile-menu-link" data-index="02">Services</a>
+      <a href="#products" class="mobile-menu-link" data-index="03">Products</a>
+      <!--<a href="#pricing" class="mobile-menu-link" data-index="04">Pricing</a>
+      <a href="#testimonials" class="mobile-menu-link" data-index="05">Testimonials</a>
+      <a href="#integrations" class="mobile-menu-link" data-index="06">Integrations</a>
+      <a href="#faq" class="mobile-menu-link" data-index="07">FAQ</a>-->
+      <a href="#cta" class="mobile-menu-link" data-index="04">Contact Us</a>
+    </div>
+    <div class="mobile-menu-footer">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</div>
+
+<!-- Side Panels -->
+<nav class="side-panel left" aria-label="Scroll indicators">
+  <span class="side-label">Scroll</span>
+  <div class="side-track"><div class="side-track-fill" id="leftTrack"></div></div>
+  <div class="side-dot active"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-readout" id="scrollPct">00</div>
+</nav>
+
+<nav class="side-panel right" aria-label="Status indicators">
+  <span class="side-label">Status</span>
+  <div class="side-track"><div class="side-track-fill" id="rightTrack"></div></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot active"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-dot"></div>
+  <div class="side-readout">LMN</div>
+</nav>
+
+<main class="main">
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+      <!--<div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span>Now in Public Beta</span>
+      </div>-->
+      <h1>We deal with <em>Complications</em><br>to offer you <em>Convenience</em></h1>
+      <p class="hero-sub">
+        <span class="hero-sub-line">Looking to establish an online presence</span>
+        <span class="hero-sub-line"> for your business or want to turn</span>
+        <span class="hero-sub-line"> your app idea into reality?</span>
+        <br class="hero-sub-desktop-break"> <span class="hero-sub-line">ForkHash is the perfect solution.</span>
+      </p>
+      <div class="hero-ctas">
+	  	<!--<a href="#pricing" class="btn-primary">Contact Us</a>-->
+        <a href="#cta" class="hero-contact-logo" aria-label="Contact ForkHash">
+          <img src="images/Logo/ForkHash Logo 1 Trans.png" alt="ForkHash Technologies">
+        </a>
+        <!--<a href="#features" class="btn-secondary">See How It Works</a>-->
+      </div>
+      <!--<div class="hero-metrics">
+        <div class="metric">
+          <div class="metric-value"><span class="counter" data-target="99.9" data-decimals="1">0.0</span><span>%</span></div>
+          <div class="metric-label">Uptime SLA</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value"><span class="counter" data-target="4200" data-decimals="0">0</span><span>+</span></div>
+          <div class="metric-label">Teams Active</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value"><span class="counter" data-target="12" data-decimals="0">0</span><span>ms</span></div>
+          <div class="metric-label">Avg Latency</div>
+        </div>-->
+    </div>
+  </section>
+
+  <!-- ═══ LOGO TICKER ═══ -->
+  <div class="logo-ticker reveal">
+    <div class="logo-ticker-label">Our Expertise</div>
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-item">Mobile App Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Website Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Enterprise Software Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Workflow Automation Systems</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Driven Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Search Engine Optimization</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cybersecurity Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cloud Architecture</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Image Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Video Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Agent Creation</span><span class="ticker-dot"></span>
+      <!-- Duplicated for seamless loop -->
+      <span class="ticker-item">Mobile App Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Website Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Enterprise Software Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Workflow Automation Systems</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Driven Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Search Engine Optimization </span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cybersecurity Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cloud Architecture</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Image Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Video Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Agent Creation</span><span class="ticker-dot"></span>
+    </div>
+    <div class="ticker-track ticker-track-reverse" aria-hidden="true">
+      <span class="ticker-item">Mobile App Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Website Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Enterprise Software Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Workflow Automation Systems</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Driven Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Search Engine Optimization</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cybersecurity Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cloud Architecture</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Image Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Video Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Agent Creation</span><span class="ticker-dot"></span>
+      <!-- Duplicated for seamless loop -->
+      <span class="ticker-item">Mobile App Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Website Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Enterprise Software Development</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Workflow Automation Systems</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Driven Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Search Engine Optimization</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cybersecurity Solutions</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Cloud Architecture</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Image Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">Video Generation</span><span class="ticker-dot"></span>
+      <span class="ticker-item">AI Agent Creation</span><span class="ticker-dot"></span>
+    </div>
+  </div>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="section" id="features">
+    <div style="text-align: center;font-size: 16px;font-weight: 500;letter-spacing: 0.25em;text-transform: uppercase;color: #ffffff;opacity: 1;">Our Services</div>
+    <div class="feature-slider" id="featureSlider" role="region" aria-label="Feature highlights" aria-roledescription="carousel" tabindex="0">
+      <div class="feature-slider-track">
+        <div class="feature reveal" role="group" aria-roledescription="slide">
+          <div class="feature-visual">
+            <img src="images/Service-1.5.png" alt="Intelligent automation dashboard">
+          </div>
+          <div class="feature-content" style="padding-top: 5px;">
+            <!--<div class="feature-number">01</div>-->
+            <p class="section-tag">01 - Workflow Automation</p>
+            <h2 class="section-title">Eliminate Busywork. <strong>Scale Seamlessly.</strong> Save Thousands of Hours.</h2>
+            <p class="section-body">
+              Stop wasting valuable time on repetitive, manual tasks. We build intelligent, custom automation ecosystems using cutting-edge tools like Make and n8n.
+              <ul style="padding-left: 15px;font-family: Montserrat, sans-serif;font-size: 0.95rem;font-weight: 300;line-height: 1.8;color: var(--slate-light);padding-top: 10px;">
+                <li>Automated lead pipelines</li>
+                <li>Omnichannel content syndication</li>
+                <li>Growth-focused workflows</li>
+                <li>Faster work Completion</li>
+              </ul>
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reverse reveal" role="group" aria-roledescription="slide">
+          <div class="feature-visual">
+            <img src="images/Service-2.2.webp" alt="Predictive analytics visualization">
+          </div>
+          <div class="feature-content">
+            <!--<div class="feature-number">01</div>-->
+            <p class="section-tag">02 - Mobile App Development</p>
+            <h2 class="section-title">Stunning Apps. Flawless Performance. <strong>Built to Scale.</strong></h2>
+            <p class="section-body">
+              We engineer high-performance mobile applications utilizing the latest and future-proof tech stack, ensuring fastest operational speed and a consistent user experience.
+              <ul style="padding-left: 15px;font-family: Montserrat, sans-serif;font-size: 0.95rem;font-weight: 300;line-height: 1.8;color: var(--slate-light);padding-top: 10px;">
+                <li>User-Centric UI/UX</li>
+                <li>Cross-Platform Support</li>
+                <li>Secure Cloud Backend</li>
+                <li>Seamless API integrations</li>
+              </ul>
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reveal" role="group" aria-roledescription="slide">
+          <div class="feature-visual">
+            <img src="images/Service-3.1.webp" alt="Unified team workspace">
+          </div>
+          <div class="feature-content">
+            <!--<div class="feature-number"></div>-->
+            <p class="section-tag">03 - Web Development</p>
+            <h2 class="section-title">Building fast, scalable, and secure web solutions for your <strong>business growth</strong></h2>
+            <p class="section-body">
+              In today's fast-paced digital market, a website must be more than an online brochure, it needs to be a high-performing revenue driver. For which ForkHash offers -:
+              <ul style="padding-left: 15px;font-family: Montserrat, sans-serif;font-size: 0.95rem;font-weight: 300;line-height: 1.8;color: var(--slate-light);padding-top: 10px;">
+                <li>Modern Tech Stack Deployment</li>
+                <li>Full-Stack Custom Development</li>
+                <li>Mobile-First & Responsive Design</li>
+                <li>Custom Domain with Business Email</li>
+              </ul>
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reverse reveal" role="group" aria-roledescription="slide">
+          <div class="feature-visual">
+            <img src="images/Service-4.1.webp" alt="Predictive analytics visualization">
+          </div>
+          <div class="feature-content">
+            <!--<div class="feature-number">01</div>-->
+            <p class="section-tag">04 - AI-Driven Solutions</p>
+            <h2 class="section-title">Transforming operations & predictive insights with custom <strong>AI Solutions.</strong></h2>
+            <p class="section-body">
+              Artificial Intelligence is no longer a luxury; it is the ultimate engine for operational efficiency and data-driven decision-making. At ForkHash we offer -:
+              <ul style="padding-left: 15px;font-family: Montserrat, sans-serif;font-size: 0.95rem;font-weight: 300;line-height: 1.8;color: var(--slate-light);padding-top: 10px;">
+                <li>Custom AI Agents for automation</li>
+                <li>Predictive Analytics & Big Data</li>
+                <li>Business Process Automation (BPA)</li>
+                <li>Intelligent Virtual Assistants</li>
+              </ul>
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reveal" role="group" aria-roledescription="slide">
+          <div class="feature-visual">
+            <img src="images/Service-5.2.webp" alt="Unified team workspace">
+          </div>
+          <div class="feature-content">
+            <!--<div class="feature-number">01</div>-->
+            <p class="section-tag">05 - Enterprise Software</p>
+            <h2 class="section-title">Engineering robust, scalable softwares to <strong>power enterprise growth.</strong></h2>
+            <p class="section-body">
+              Managing complex business workflows requires highly secure, integrated software ecosystems that eliminate data silos. For which ForkHash offers -:
+              <ul style="padding-left: 15px;font-family: Montserrat, sans-serif;font-size: 0.95rem;font-weight: 300;line-height: 1.8;color: var(--slate-light);padding-top: 10px;">
+                <li>Custom ERP & CRM Architectures</li>
+                <li>Automated Billing & Invoicing Engines</li>
+                <li>Enterprise E-Commerce Platforms</li>
+                <li>Data-Driven Admin Dashboards</li>
+                <!--<li>Custom Industrial Software Solutions</li>-->
+              </ul>
+            </p>
+          </div>
+        </div>
+
+        <div class="feature feature-services reveal" role="group" aria-roledescription="slide">
+          <div class="integrations-grid services-grid">
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5M7.5 13l2-2 1.7 1.2 2.8-3.2"/></svg>
+              </div>
+              <div class="integration-name">Search Engine Optimization</div>
+              <!--<p>We engineer data-driven SEO strategies that go far beyond generic keywords, optimizing your entire digital footprint</p>-->
+            </div>
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 12-5v14L3 14z"/><path d="M15 9c2.5 0 4 1.2 4 3s-1.5 3-4 3M6 15l1.5 5H11l-2-4.2M19 9l2-2M20 12h3M19 15l2 2"/></svg>
+              </div>
+              <div class="integration-name">Digital Marketing</div>
+              <!--<p>We create comprehensive digital marketing campaigns that drive engagement and conversions across all channels</p>-->
+            </div>
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M6 16c.7-1.5 1.7-2.2 3-2.2s2.3.7 3 2.2M14 9h4M14 13h4M14 17h3"/></svg>
+              </div>
+              <div class="integration-name">Cyber Security Solutions</div>
+              <!--<p>We design eye-catching digital cards that make a lasting impression and drive engagement</p>-->
+            </div>
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 5 12-3v13L8 13z"/><path d="M8 8H4a2 2 0 0 0-2 2v10h18v-5M5 20l2-7M15 6v5"/></svg>
+              </div>
+              <div class="integration-name">Card and Video Editing</div>
+              <!--<p>We create compelling video content that tells your story and engages your audience</p>-->
+            </div>
+          </div>
+          <div class="integration-item service-more-card">
+            <!--<div class="integration-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>-->
+            <div class="integration-name service-more-name">And a Lot More Related to I.T.</div>
+          </div>
+          <!--  <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div class="integration-name">Jira</div>
+            </div>
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
+              </div>
+              <div class="integration-name">Airtable</div>
+            </div>
+            <div class="integration-item">
+              <div class="integration-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+              </div>
+              <div class="integration-name">Outlook</div>
+            </div>-->
+          
+        </div>
+
+
+      </div>
+    </div>
+    <div class="feature-slider-nav" id="featureSliderNav" aria-label="Choose a feature"></div>
+
+  </section>
+
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ PRODUCTS ═══ -->
+  <section class="section section-center products-section" id="products">
+    <p class="section-tag reveal">OUR PRODUCTS</p>
+    <!--<h2 class="section-title reveal reveal-d1">Meet the tools that <strong>move work forward</strong></h2>
+    <p class="section-body reveal reveal-d2">A connected workspace for building, understanding, and improving the way your team works.</p>-->
+
+    <div class="product-carousel reveal reveal-d3" id="productCarousel" role="region" aria-label="ForkHash products" aria-roledescription="carousel">
+      <div class="product-stage" id="productStage">
+
+        <article class="product-device is-active" data-title="HashBillBook" data-category="Billing - Invoicing" data-description="HashBillBook is a comprehensive billing and invoicing solution designed to streamline your financial operations."  role="group" aria-roledescription="slide">
+          <div class="product-preview-pair">
+            <div class="product-preview product-preview-desktop">
+              <div class="product-desktop-frame">
+                <div class="product-window-bar"><i></i><i></i><i></i><span>HashBillBook</span></div>
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add desktop screenshot<code>images/products/HashBillBook-1.webp</code></div>
+                  <img class="product-preview-image" src="images/products/HashBillBook-1.webp" alt="HashBillBook desktop product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Desktop</span>-->
+            </div>
+            <div class="product-preview product-preview-mobile">
+              <div class="product-mobile-frame">
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add mobile screenshot<code>images/products/HashBillBook-2.webp</code></div>
+                  <img class="product-preview-image" src="images/products/HashBillBook-2.webp" alt="HashBillBook mobile product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Mobile</span>-->
+            </div>
+          </div>
+        </article>
+
+        <article class="product-device" data-title="ForkKart" data-category="Ecommerce Platform" data-description="ForkKart is one of templates for the full-featured ecommerce portal. To get a similar ecommerce portal for your brand contact ForkHash." role="group" aria-roledescription="slide" aria-hidden="true">
+          <div class="product-preview-pair">
+            <div class="product-preview product-preview-desktop">
+              <div class="product-desktop-frame">
+                <div class="product-window-bar"><i></i><i></i><i></i><span>ForkKart - Sneaker Store</span></div>
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add desktop screenshot<code>images/products/Ecommerce-1.webp</code></div>
+                  <img class="product-preview-image" src="images/products/Ecommerce-1.webp" alt="Ecommerce desktop product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Desktop</span>-->
+            </div>
+            <div class="product-preview product-preview-mobile">
+              <div class="product-mobile-frame">
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add mobile screenshot<code>images/products/Ecommerce-2.webp</code></div>
+                  <img class="product-preview-image" src="images/products/Ecommerce-2.webp" alt="Ecommerce mobile product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Mobile</span>-->
+            </div>
+          </div>
+        </article>
+
+        <article class="product-device" data-title="WareHash" data-category="Advanced CRM" data-description="WareHash is not just a traditional CRM its a multi-tenant e-commerce and business management platform" role="group" aria-roledescription="slide" aria-hidden="true">
+          <div class="product-preview-pair">
+            <div class="product-preview product-preview-desktop">
+              <div class="product-desktop-frame">
+                <div class="product-window-bar"><i></i><i></i><i></i><span>WareHash</span></div>
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add desktop screenshot<code>images/products/WareHash-1.webp</code></div>
+                  <img class="product-preview-image" src="images/products/WareHash-1.webp" alt="WareHash desktop product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Desktop</span>-->
+            </div>
+            <div class="product-preview product-preview-mobile">
+              <div class="product-mobile-frame">
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add mobile screenshot<code>images/products/WareHash-2.webp</code></div>
+                  <img class="product-preview-image" src="images/products/WareHash-2.webp" alt="WareHash mobile product screen">
+                </div>
+              </div>
+              <!--<span class="product-preview-label">Mobile</span>-->
+            </div>
+          </div>
+        </article>
+
+        <!--<article class="product-device" data-title="ForkKart" data-category="Ecommerce Platform" data-description="ForkKart is one of templates for the full-featured ecommerce portal. To get a similar ecommerce portal for your brand contact ForkHash." role="group" aria-roledescription="slide" aria-hidden="true">
+          <div class="product-preview-pair">
+            <div class="product-preview product-preview-desktop">
+              <div class="product-desktop-frame">
+                <div class="product-window-bar"><i></i><i></i><i></i><span>ForkKart - Sneaker Store</span></div>
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add desktop screenshot<code>images/products/Ecommerce-1.webp</code></div>
+                  <img class="product-preview-image" src="images/products/Ecommerce-1.webp" alt="Ecommerce desktop product screen">
+                </div>
+              </div>
+              <span class="product-preview-label">Desktop</span>
+            </div>
+            <div class="product-preview product-preview-mobile">
+              <div class="product-mobile-frame">
+                <div class="product-image-frame">
+                  <div class="product-image-placeholder">Add mobile screenshot<code>images/products/Ecommerce-2.webp</code></div>
+                  <img class="product-preview-image" src="images/products/Ecommerce-2.webp" alt="Ecommerce mobile product screen">
+                </div>
+              </div>
+              <span class="product-preview-label">Mobile</span>
+            </div>
+          </div>
+        </article>-->
+
+      </div>
+
+      <div class="product-details" aria-live="polite">
+        <p class="product-category" id="productCategory">Billing - Invoicing</p>
+        <h3 class="product-title" id="productTitle">HashBillBook</h3>
+        <p class="product-description" id="productDescription">HashBillBook is a comprehensive billing and invoicing solution designed to streamline your financial operations.</p>
+      </div>
+
+      <div class="product-controls">
+        <button class="product-arrow" id="productPrev" type="button" aria-label="Previous product">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="product-indicators" id="productIndicators" aria-label="Choose a product"></div>
+        <button class="product-arrow" id="productNext" type="button" aria-label="Next product">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <dialog class="product-lightbox" id="productLightbox" aria-label="Product image preview">
+      <div class="product-lightbox-toolbar">
+        <div class="product-lightbox-zoom-controls" aria-label="Image zoom controls">
+          <button class="product-lightbox-button" id="productLightboxZoomOut" type="button" aria-label="Zoom out">−</button>
+          <button class="product-lightbox-button product-lightbox-zoom-level" id="productLightboxZoomReset" type="button" aria-label="Reset zoom">100%</button>
+          <button class="product-lightbox-button" id="productLightboxZoomIn" type="button" aria-label="Zoom in">+</button>
+        </div>
+        <button class="product-lightbox-button product-lightbox-close" id="productLightboxClose" type="button" aria-label="Close image preview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="product-lightbox-viewport" id="productLightboxViewport">
+        <img class="product-lightbox-image" id="productLightboxImage" alt="">
+      </div>
+    </dialog>
+  </section>
+
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ PRICING ═══ -->
+<!--  <section class="section section-center" id="pricing">
+    <p class="section-tag reveal">Simple Pricing</p>
+    <h2 class="section-title reveal reveal-d1">Choose the plan that <strong>fits your scale</strong></h2>
+    <p class="section-body reveal reveal-d2">Start free. Upgrade when you're ready. No surprises, no hidden fees.</p>
+
+    <div class="pricing-toggle reveal reveal-d3">
+      <span class="pricing-toggle-label active" id="monthlyLabel">Monthly</span>
+      <div class="toggle-switch" id="pricingToggle" role="switch" aria-checked="false" tabindex="0"></div>
+      <span class="pricing-toggle-label" id="annualLabel">Annual</span>
+      <span class="save-badge" id="saveBadge">Save 30%</span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card reveal reveal-d1">
+        <div class="pricing-badge">Popular</div>
+        <div class="pricing-tier">Starter</div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Monthly</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">36</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$432 /yr</div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Annual</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">25</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$300 /yr</div>
+          </div>
+        </div>
+        <p class="pricing-desc">For small teams getting started with workflow automation.</p>
+        <ul class="pricing-features">
+          <li>Up to 10 team members</li>
+          <li>50 automated workflows</li>
+          <li>Basic analytics dashboard</li>
+          <li>Email support</li>
+          <li>5 integrations</li>
+        </ul>
+        <a href="#" class="btn-secondary">Start Free Trial</a>
+      </div>
+
+      <div class="pricing-card featured reveal reveal-d2">
+        <div class="pricing-badge">Popular</div>
+        <div class="pricing-tier">Professional</div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Monthly</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">80</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$960 /yr</div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Annual</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">56</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$672 /yr</div>
+          </div>
+        </div>
+        <p class="pricing-desc">For growing teams that need predictive intelligence and advanced automation.</p>
+        <ul class="pricing-features">
+          <li>Unlimited team members</li>
+          <li>Unlimited workflows</li>
+          <li>Predictive insights engine</li>
+          <li>Priority support + Slack</li>
+          <li>Unlimited integrations</li>
+          <li>Custom dashboards</li>
+        </ul>
+        <a href="#" class="btn-primary">Start Free Trial</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-d3">
+        <div class="pricing-badge">Popular</div>
+        <div class="pricing-tier">Enterprise</div>
+        <div class="pricing-prices">
+          <div class="price-option monthly active">
+            <div>
+              <div class="price-label">Monthly</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">160</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$1,920 /yr</div>
+          </div>
+          <div class="price-option annual">
+            <div>
+              <div class="price-label">Annual</div>
+              <div class="price-option-left">
+                <span class="price-currency">$</span>
+                <span class="price-amount">112</span>
+                <span class="price-period">/mo</span>
+              </div>
+            </div>
+            <div class="price-yearly">$1,344 /yr</div>
+          </div>
+        </div>
+        <p class="pricing-desc">For organizations requiring dedicated infrastructure and compliance controls.</p>
+        <ul class="pricing-features">
+          <li>Everything in Professional</li>
+          <li>Dedicated instance</li>
+          <li>SSO + SAML</li>
+          <li>Audit logs + compliance</li>
+          <li>Dedicated success manager</li>
+          <li>Custom SLA</li>
+          <li>On-premise deployment option</li>
+        </ul>
+        <a href="#" class="btn-secondary">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+-->
+  <div class="silk-divider reveal"></div>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+<!--  <section class="section section-center" id="testimonials">
+    <p class="section-tag reveal">What Teams Say</p>
+    <h2 class="section-title reveal reveal-d1">Trusted by teams who <strong>ship faster</strong></h2>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal reveal-d1">
+        <p class="testimonial-quote">"ForkHash replaced three tools we were paying for separately. The workflow builder alone saved our ops team 20 hours a week."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AK</div>
+          <div>
+            <div class="testimonial-name">Anna Kim</div>
+            <div class="testimonial-role">VP Operations, Arcline Systems</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-d2">
+        <p class="testimonial-quote">"The predictive insights caught a supply chain disruption 72 hours before it would have hit us. That's not incremental — that's transformational."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MR</div>
+          <div>
+            <div class="testimonial-name">Marcus Reeves</div>
+            <div class="testimonial-role">CTO, Nova Engineering</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-d3">
+        <p class="testimonial-quote">"We evaluated six platforms. ForkHash was the only one our engineers didn't complain about. Clean API, real documentation, zero bloat."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SL</div>
+          <div>
+            <div class="testimonial-name">Sarah Lin</div>
+            <div class="testimonial-role">Head of Engineering, Prism Analytics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="silk-divider reveal"></div>
+-->
+
+  <!-- ═══ INTEGRATIONS ═══ -->
+<!--  <section class="section section-center" id="integrations">
+    <p class="section-tag reveal">Integrations</p>
+    <h2 class="section-title reveal reveal-d1">Connects to <strong>everything you use</strong></h2>
+    <p class="section-body reveal reveal-d2">Native integrations with the tools your team already depends on. No middleware required.</p>
+
+    <div class="integrations-grid reveal reveal-d3">
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </div>
+        <div class="integration-name">GitHub</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6"/></svg>
+        </div>
+        <div class="integration-name">Notion</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m22 5-10 7L2 5"/></svg>
+        </div>
+        <div class="integration-name">Gmail</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="integration-name">Slack</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="integration-name">Stripe</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <div class="integration-name">Jira</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
+        </div>
+        <div class="integration-name">Airtable</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+        </div>
+        <div class="integration-name">Outlook</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <div class="integration-name">Datadog</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><circle cx="6" cy="6" r="1"/><circle cx="6" cy="18" r="1"/></svg>
+        </div>
+        <div class="integration-name">AWS</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        </div>
+        <div class="integration-name">Tableau</div>
+      </div>
+      <div class="integration-item">
+        <div class="integration-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="integration-name">Okta</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="silk-divider reveal"></div>
+-->
+
+  <!-- ═══ FAQ ═══ -->
+<!--  <section class="section section-center" id="faq">
+    <p class="section-tag reveal">Frequently Asked</p>
+    <h2 class="section-title reveal reveal-d1">Questions we hear <strong>most often</strong></h2>
+
+    <div class="faq-list reveal reveal-d2">
+      <div class="faq-controls">
+        <button class="faq-toggle-all" id="faqToggleAll">Expand All</button>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How long does onboarding take?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Most teams are fully operational within 48 hours. Our onboarding wizard walks you through connecting your tools, importing existing workflows, and inviting team members. Enterprise customers receive a dedicated onboarding specialist.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can I migrate from my current platform?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. We provide migration tools for Zapier, Make, and n8n workflows. Our team handles the heavy lifting for enterprise migrations — most are completed within one week with zero downtime.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What happens when I exceed my plan limits?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">We never cut you off mid-workflow. You'll receive a notification at 80% and 100% of your limit. Overages are billed at a transparent per-unit rate, or you can upgrade your plan at any time.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Is my data encrypted?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">All data is encrypted at rest (AES-256) and in transit (TLS 1.3). Enterprise plans include dedicated encryption keys, SOC 2 Type II compliance, and optional data residency controls for EU and APAC regions.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do you offer a free trial?<span class="faq-icon"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Every plan includes a 14-day free trial with full feature access. No credit card required. At the end of the trial, you choose your plan — or your workspace converts to a limited free tier automatically.</div></div>
+      </div>
+    </div>
+  </section>
+-->
+  <!-- ═══ FOOTER CTA ═══ -->
+  <section class="footer-cta" id="cta">
+    <p class="section-tag reveal">Contact Us</p>
+    <!--<h2 class="section-title reveal reveal-d1">To engineer your vision to perfection</h2>-->
+    <p class="section-body reveal reveal-d2" style="margin: 0 auto; color: #FFFFFF;">To engineer your vision to perfection.</p>
+    <div class="footer-ctas reveal reveal-d3">
+      <a href="tel:+918305080634" class="btn-primary">Call +91-8305080634</a>
+      <div class="footer-socials" aria-label="Social media">
+        <a href="https://wa.me/918305080634" class="footer-social-link whatsapp-link" aria-label="Chat with ForkHash on WhatsApp" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.08 0C5.53 0 .2 5.33.2 11.9c0 2.1.55 4.15 1.6 5.95L.1 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.88-5.33 11.9-11.9a11.83 11.83 0 0 0-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.38a9.87 9.87 0 0 1-1.52-5.26c0-5.48 4.45-9.93 9.92-9.93a9.87 9.87 0 0 1 7.03 2.92 9.87 9.87 0 0 1 2.9 7.04c-.01 5.48-4.46 9.93-9.94 9.93Zm5.45-7.44c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.53.07-.81.37-.28.3-1.06 1.03-1.06 2.5s1.09 2.9 1.24 3.1c.15.2 2.14 3.27 5.18 4.58.72.31 1.29.5 1.73.64.73.23 1.4.2 1.93.12.59-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/forkhash/" class="footer-social-link instagram-link" aria-label="Visit ForkHash on Instagram" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.5" cy="6.8" r="1"/></svg>
+        </a>
+        <a href="https://www.youtube.com/" class="footer-social-link youtube-link" aria-label="Visit YouTube" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+        </a>
+      </div>
+      <a href="mailto:forkhash@gmail.com" class="btn-secondary">forkhash@gmail.com</a>
+    </div>
+
+    <div class="footer-bar reveal reveal-d4" style="margin-top: 80px;">
+      <div class="footer-brand">ForkHash &mdash; 2026</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Status</a>
+        <!--<span class="footer-credit">Design: <a href="https://forkhash.com" target="_blank" rel="nofollow">ForkHash</a></span>
+        <span class="footer-credit">Images: <a href="https://safaanhashmi.github.io" target="_blank" rel="nofollow">Safaan</a></span>-->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
