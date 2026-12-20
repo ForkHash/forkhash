@@ -838,6 +838,44 @@ body.menu-open .top-nav { background: rgba(15,17,21,0.95); backdrop-filter: blur
 }
 .footer-credit a:hover { opacity: 0.8; }
 
+/* ── Marketplace profile strip ── */
+.marketplace-proof {
+  max-width: 860px; margin: 24px auto 0; padding: 28px clamp(16px, 4vw, 36px);
+  border: 1px solid rgba(176,184,196,0.12); border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+  box-shadow: 0 18px 50px rgba(0,0,0,0.14); text-align: center;
+}
+.marketplace-proof-eyebrow {
+  margin: 0 0 8px; color: var(--slate-warm); font-size: 9px;
+  font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase;
+}
+.marketplace-proof-heading h2 {
+  margin: 0; color: var(--ivory); font-size: clamp(1rem, 2.4vw, 1.35rem);
+  font-weight: 300; letter-spacing: -0.02em;
+}
+.marketplace-proof-heading strong { color: var(--ivory); font-weight: 600; }
+.marketplace-profiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.marketplace-profile {
+  min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 9px; padding: 14px 8px 12px; border: 1px solid rgba(176,184,196,0.1);
+  border-radius: 14px; background: rgba(15,17,21,0.48); color: var(--ivory);
+  text-decoration: none; transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+.marketplace-profile:hover { transform: translateY(-3px); border-color: rgba(176,184,196,0.28); background: rgba(255,255,255,0.045); }
+.marketplace-profile:focus-visible { outline: 2px solid var(--silver); outline-offset: 3px; }
+.marketplace-rating {
+  display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px;
+  border: 1px solid rgba(247,190,75,0.2); border-radius: 999px;
+  color: #f7c66a; font-size: 8px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.marketplace-rating svg { width: 10px; height: 10px; fill: currentColor; }
+.marketplace-wordmark { font-size: clamp(0.9rem, 2vw, 1.15rem); font-weight: 700; letter-spacing: -0.04em; }
+.freelancer-profile .marketplace-wordmark { color: #29b2fe; }
+.fiverr-profile .marketplace-wordmark { color: #1dbf73; }
+.upwork-profile .marketplace-wordmark { color: #9bdc83; }
+.marketplace-profile-action { color: var(--slate-warm); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; }
+.marketplace-profile-action span { color: var(--slate-light); font-size: 11px; }
+
 /* ══════════════════════════════════
    RESPONSIVE
    ══════════════════════════════════ */
@@ -876,6 +914,13 @@ body.menu-open .top-nav { background: rgba(15,17,21,0.95); backdrop-filter: blur
   .hero-sub-line:nth-of-type(4) { width: 68%; }
   .hero-sub-desktop-break { display: none; }
   .btn-primary, .btn-secondary { width: 100%; max-width: 280px; text-align: center; }
+  .marketplace-proof { margin: 12px auto 0; padding: 22px 12px; border-radius: 16px; }
+  .marketplace-proof-eyebrow { font-size: 8px; }
+  .marketplace-profiles { gap: 8px; margin-top: 16px; }
+  .marketplace-profile { gap: 8px; padding: 12px 4px 10px; border-radius: 12px; }
+  .marketplace-rating { gap: 3px; padding: 4px 6px; font-size: 7px; letter-spacing: 0.04em; }
+  .marketplace-wordmark { font-size: clamp(0.75rem, 3vw, 0.95rem); }
+  .marketplace-profile-action { font-size: 7px; letter-spacing: 0.04em; }
   .section { padding: 0px 0; margin: 60px 0; }
   .feature-visual { height: 240px; border-radius: 24px; }
   .pricing-card { padding: 32px 24px; border-radius: 28px; }
